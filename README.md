@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Vũ Đức Anh (theo tên VuDucAnh trong repo)
+- Mã học viên: 2A202603714
+- Lớp: K5 · Track 1
+- Sản phẩm AI: SổSạch — nhận ảnh/file hóa đơn đầu vào của văn phòng kế toán, đọc, đối chiếu mã số thuế và nhập vào phần mềm; 1 việc = 1 hóa đơn được xử lý trọn quy trình.
+- Nguồn số liệu: Đề bài 1 · SổSạch, [docs/02-ba-de-gia-dinh.md](docs/02-ba-de-gia-dinh.md); giá token và tỷ giá giữ theo sheet 9 của đề. Toàn bộ số kinh doanh là giả định, chưa đo thực tế.
 
 | Phần | Ở đâu |
 |---|---|

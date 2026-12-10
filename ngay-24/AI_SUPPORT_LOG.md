@@ -1,7 +1,15 @@
 # Nhật ký hỗ trợ AI
 
-Ghi rõ việc AI làm, bạn làm, và bạn đã kiểm lại thế nào. Không dùng AI thì thay bảng bằng dòng `Không dùng AI trong bài này.` Xem [hướng dẫn](../docs/08-nhiem-vu-5-trinh-bay-va-nop.md#ai-log).
+Ngày thực hiện: 10/12/2026. Công cụ: Codex. Người học yêu cầu hoàn thành Lab 24; AI thực hiện cả phần tính toán và soạn bản trả lời, không chỉ phản biện. Chưa ghi nhận người học đã tự đối soát, phỏng vấn khách hay trình bày trên lớp. Các việc kiểm tra dưới đây do AI chạy bằng công cụ, không gắn nhãn là học viên tự làm.
 
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| NV0 và chọn nguồn | Đọc README, rubric, hướng dẫn, workbook và script; chọn Đề bài 1 vì repo chưa có dữ liệu dự án riêng; điền thông tin theo tên repo | Yêu cầu hoàn thành lab; cần xác nhận cách viết có dấu của họ tên trước nộp | Ghi Chưa cho 6 đầu vào trước đó, dẫn docs/02 cho số đề; không nhận điểm thưởng từ dữ liệu không có |
+| Phần A | Phân loại 11 giao dịch, lập 3 báo cáo bằng công thức ở ô vàng, trả lời 4 câu và bài mua/thuê | Chưa có bước tự tính hoặc xác nhận của người học trong phiên | Đối chiếu lỗ −174 triệu, dòng tiền kinh doanh −19 triệu, tiền cuối 921 triệu và cân đối 1.341 triệu; sửa bản nháp câu 1 từ 22 thành 2 triệu lãi tháng 2, tiền giảm 88 triệu |
+| NV1 | Nhập đủ 13 giả định chi phí và nguồn từng dòng; tách token, công kiểm tra, hạ tầng/đánh giá/khác | Cần đọc lại đơn vị 1 việc và nguồn đề | Tính độc lập 254,3724 + 250 + 200 = 704,3724 đồng; chỉ ra AI nhỉnh hơn người kiểm tra, giữ số đúng dù khác trực giác bối cảnh |
+| NV2 | Nhập giá gói và cơ cấu 70/30, thực hiện 3 phép thử; giữ nguyên cảnh báo khách lớn | Chưa có phỏng vấn hay bằng chứng sẵn lòng trả | So 2.200 đồng với sàn 2.113,1172; khách lớn trả 107,375% lương; gói không giới hạn có giá vốn 141,5824% doanh thu; không giảm phí để xóa cảnh báo |
+| NV3 | Giữ mặc định lạc quan/xấu, tính lại workbook bằng Microsoft Excel và tính độc lập dòng tiền 24 tháng bằng Python | Cần xác minh churn, CAC và khả năng ký khách trước khi dùng cho quyết định thực tế | Đối chiếu NPV, mọi tháng dòng tiền, đáy tiền, tháng hết tiền; xấu churn 4,8% và CAC 13,5 triệu; kiểm đủ sốc; giữ xấu hết tiền tháng 7 |
+| NV4 | Soạn 5 câu quyết định, luật NẾU–TRONG–THÌ–KHÔNG THÌ và 6 ngưỡng; đề xuất thử nghiệm riêng | Chưa có phê duyệt chi tiền hoặc xác nhận quyết định của người học | Đối chiếu doanh thu tối thiểu 3.713.925,59 đồng, biên 62,323178%, CAC trần 11.097.586,54; làm tròn khách mới 10,1166 lên 11; phân biệt trần thử nghiệm 420 triệu là dự toán mới, chưa phải kết quả mô hình đầy đủ |
+| NV5 và tự kiểm | Soạn 3 slide từ các giá trị workbook, ghi nguồn; chạy check_setup.py, tom_tat.py và kiem_nop_bai.py | Cần đọc, chỉnh lời theo cách hiểu của mình và tập nói tối đa 3 phút trước nộp | Excel lưu giá trị công thức; đối chiếu bảng Slide 2 với file, kiểm không mất công thức gốc và giải thích cảnh báo tiền mặt thay vì thay giả định |
+
+Giới hạn: chưa có số tự đo, bằng chứng người học tự làm hay dữ liệu khách hàng thực. Không tuyên bố đã trình bày, nộp LMS, commit hoặc push. Giá token/tỷ giá lấy đúng đề và sheet 9, không nhận là đã tra mới. Đề xuất thử nghiệm và các điều kiện mở rộng cần được người học xem xét, rồi tính lại ngân sách theo phạm vi thật trước khi chi.
